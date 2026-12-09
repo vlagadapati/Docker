@@ -2,4 +2,4 @@ FROM almalinux:9
 ENV course="docker" \
     trainer="Venkat" \
     duration="180Days"
-    
+CMD ["sleep","300"]
